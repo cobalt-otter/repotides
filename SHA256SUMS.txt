@@ -1,0 +1,4 @@
+8e663ff14256911e549bffd10400d12c791f5f03660bfb4d1456e11ca1beb7e2  repotides-0.1.0-py3-none-any.whl
+21858f502e9c83aba049214972bda08d87611ddb28a3e536b3ddcfcbc6408202  repotides-0.1.0.tar.gz
+d49c107ac2661fe1bbfe82741b7fce536d8c6ed29b25b242c9cac21549b9079f  repotides-demo.html
+6a8cbc0db04d807cd2ecd3f831b5c760f3d8c66a5bf4567d039fc4c45186faf3  repotides.pyz

@@ -1,7 +1,0 @@
-include README.zh-CN.md CONTRIBUTING.md
-recursive-include tests *.py *.mjs
-recursive-include repotides/web *.html *.css *.js
-include action.yml
-recursive-include scripts *.py
-include package.json package-lock.json
-include docs/index.html docs/preview.png
