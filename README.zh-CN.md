@@ -1,6 +1,6 @@
 # RepoTides
 
-[English](README.md) · [交互演示](https://cobalt-otter.github.io/repotides/) · [参与贡献](CONTRIBUTING.md)
+[English](README.md) · [交互演示](https://cobalt-otter.github.io/repotides/) · [看分段演示](https://cobalt-otter.github.io/repotides/tour/zh.html) · [参与贡献](CONTRIBUTING.md)
 
 **合并这次改动之前，还有哪些文件值得一起检查？** RepoTides 读取本地 Git 历史，找出经常与当前文件一起修改的路径。你可以查看每条建议对应的提交，了解谁参与过这些改动，也可以打开一份离线 HTML 报告，探索整个仓库。
 

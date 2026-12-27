@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111419">
+  <title>RepoTides · Quick tour</title>
+  <meta name="description" content="Use Git history to check which tests often change with the file you’re editing.">
+  <link rel="alternate" hreflang="en" href="./">
+  <link rel="alternate" hreflang="zh-Hans" href="zh.html">
+  <link rel="stylesheet" href="tour.css">
+  <script src="tour.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="kicker">
+      <span class="tour">Quick tour</span>
+      <span class="category">Code review</span>
+    </div>
+    <nav aria-label="Language">
+      <span lang="en" aria-current="page">English</span>
+      <a lang="zh-Hans" hreflang="zh-Hans" href="zh.html">简体中文</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="intro">
+      <div>
+        <h1>RepoTides</h1>
+        <p>Use Git history to check which tests often change with the file you’re editing.</p>
+      </div>
+      <a class="launch" href="../">Try demo <span aria-hidden="true">→</span></a>
+    </div>
+
+    <div class="walkthrough">
+      <figure>
+        <div class="screen">
+          <video id="demo" width="1920" height="1080" poster="poster.jpg" src="demo.mp4"
+                 controls playsinline preload="none" aria-label="RepoTides · Quick tour">
+            <track kind="captions" srclang="en" label="English" src="en.vtt" default>
+            <track kind="captions" srclang="zh-Hans" label="简体中文" src="zh.vtt">
+          </video>
+          <img src="poster.jpg" width="1920" height="1080" alt="A year of activity in the sample repository, with router.ts selected and its test ranked first." hidden>
+        </div>
+        <figcaption>
+          <span class="captions"><span aria-hidden="true">CC</span> English · 简体中文</span>
+          <a href="poster.jpg">View still <span aria-hidden="true">↗</span></a>
+        </figcaption>
+        <p id="unavailable" class="message" tabindex="-1" role="status" hidden>Video unavailable. Follow the written steps in Chapters.</p>
+        <p id="missing-track" class="message" role="status" hidden>A caption track is unavailable. Each chapter includes written instructions.</p>
+      </figure>
+
+      <section aria-labelledby="chapters" data-play="Play from">
+        <div class="section-heading">
+          <h2 id="chapters">Chapters</h2>
+          <span class="duration">0:16</span>
+        </div>
+        <ol role="list">
+          <li>
+            <h3 data-start="0.000"><span class="time">0:00</span> Explore the past year</h3>
+            <p>In the sample report, select <strong>All</strong> above the activity chart. The colored bands show changes by folder.</p>
+          </li>
+          <li>
+            <h3 data-start="5.304"><span class="time">0:05</span> Find the router</h3>
+            <p>Search for <strong>router.ts</strong> in <strong>Hotspots</strong>. Select the file under core/routing to see its history.</p>
+          </li>
+          <li>
+            <h3 data-start="8.726"><span class="time">0:08</span> Check the suggested test</h3>
+            <p>Look under <strong>Also review</strong>. Of 217 eligible commits that changed the router, 154 also changed <strong>router.test.ts</strong>.</p>
+          </li>
+          <li>
+            <h3 data-start="10.865"><span class="time">0:10</span> Read the commits</h3>
+            <p>Select the <strong>71%</strong> row. Expand a shared commit to read its message and see which other files changed.</p>
+          </li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>Past changes are a clue. Check the current change before deciding whether the test needs an update.</p>
+    <div>
+      <a href="https://github.com/cobalt-otter/repotides">Source code</a>
+      <a href="https://github.com/cobalt-otter/repotides/releases/tag/v0.1.0">Download <span>v0.1.0</span></a>
+    </div>
+  </footer>
+</body>
+</html>

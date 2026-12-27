@@ -1,6 +1,6 @@
 # RepoTides
 
-[简体中文](README.zh-CN.md) · [Interactive sample](https://cobalt-otter.github.io/repotides/) · [Contributing](CONTRIBUTING.md)
+[简体中文](README.zh-CN.md) · [Interactive sample](https://cobalt-otter.github.io/repotides/) · [Watch the quick tour](https://cobalt-otter.github.io/repotides/tour/) · [Contributing](CONTRIBUTING.md)
 
 **What else should I check before merging this change?** RepoTides reads local Git history and ranks files that often changed with yours. Inspect the exact commits behind a suggestion, see who worked on them, or open a single offline HTML report to explore the whole repository.
 
