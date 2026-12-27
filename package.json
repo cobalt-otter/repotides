@@ -1,0 +1,14 @@
+{
+  "name": "repotides-browser-tests",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser integration tests for the RepoTides Python package",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/browser.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}

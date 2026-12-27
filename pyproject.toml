@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repotides"
+version = "0.1.0"
+description = "Offline Git history explorer and evidence-backed related-file reviews"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "cobalt-otter"}]
+dependencies = []
+keywords = ["git", "code-review", "co-change", "visualization", "offline"]
+
+[project.scripts]
+repotides = "repotides.__main__:main"
+
+[tool.setuptools]
+packages = ["repotides", "repotides.web"]
+
+[tool.setuptools.package-data]
+"repotides.web" = ["*.html", "*.css", "*.js"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP", "SIM"]
